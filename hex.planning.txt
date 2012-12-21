@@ -1,0 +1,52 @@
+01100001 a	x61 - x7a
+01000001 A	x41 - x5a
+00110000 0	x30 - x39
+
+e = 65
+a = 61
+r = 72
+s = 73
+t = 74
+n = 6e
+l = 6c
+
+ip = instruction pointer
+dp = data pointer
+ip = dp = 0
+
+directions (D):
+	2 = E
+	3 = SE
+	4 = S
+	5 = SW
+	6 = W
+	7 = NW
+	8 = N
+	9 = NE
+	
+//booleans (B):
+//	0 = '=='
+//	1 = '<'
+//	2 = '>'
+	
+DY = move dp in D direction Y spaces
+aD = print one character from dp in (D)irection
+bY = add Y to dp value
+cY = set dp value to Y
+dD YY = move ip in D direction YY spaces
+eD YY = if dp value in D dir == YY then do next instr., else skip
+fD YY DZ = if dp value in D dir == YY then jmp ip DZ
+00 = end prog
+
+H  e  l  o  _  w  r  d
+48 65 6c 6f 20 77 72 64
+
+08 31 a8 c5 61 a2 a4 a4
+64 a6 02 f6 62 a6
+c7 51 27
+a8 91 21 a6 62 a5
+64 bf 61 a4 a2
+
+
+d2 1c 48 65 6c 6c 6f 20 77 6f 72 6c 64 00 24 f2 00 2c a2 d6 0a 00
+
