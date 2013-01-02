@@ -23,12 +23,19 @@ directions (D):
 	7 = NW
 	8 = N
 	9 = NE
-	
+
 //booleans (B):
 //	0 = '=='
 //	1 = '<'
 //	2 = '>'
-	
+
+3D  print one char from dp in D dir.
+4DY move ip D dir. Y chars
+5Y  set dp value to Y
+6DY move dp D dir. Y chars
+7Y  add Y to dp value
+
+
 DY = move dp in D direction Y spaces
 aD = print one character from dp in (D)irection
 bY = add Y to dp value
